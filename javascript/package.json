@@ -16,7 +16,11 @@
     "readline-sync": "^1.4.10"
   },
   "devDependencies": {
-    "chai": "^4.4.1",
+    "chai": "^6.3.0",
     "mocha": "^12.0.3"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.9"
   }
 }
